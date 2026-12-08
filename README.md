@@ -184,3 +184,14 @@ render();
 </script>
 </body>
 </html>
+<div class="card">
+  <h3>📘 Grade 12 English Textbook</h3>
+  <p>English စာအုပ် PDF အပြည့်အစုံ ဖတ်ရန်</p>
+  <a href="Grade%2012%20English%20Textbook.pdf"
+     target="_blank"
+     class="next"
+     style="display:block;text-align:center;text-decoration:none">
+    📖 English PDF ဖတ်ရန်
+  </a>
+</div>
+
